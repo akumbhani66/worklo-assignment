@@ -137,3 +137,5 @@ performance-test.js
 .env.*
 !.env*.template
 !.env*.example
+
+.env*

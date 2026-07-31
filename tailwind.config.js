@@ -114,11 +114,9 @@ module.exports = {
       },
     },
   },
-  plugins: [
-    require('animatecss-tailwind-adapter')({
-        duration: '200ms', 
-        delay: '1s', 
-        iterationCount: '4'
-    })
-  ],
+  // animatecss-tailwind-adapter was removed: its dependency
+  // @aaron205whitmore/postcss-animate-utils has been unpublished from npm, so any clean
+  // install fails. Nothing in the app used the Animate.css catalog it provided - the only
+  // animate-* classes in use are Tailwind's own and the ones defined above.
+  plugins: [],
 };
